@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "lib": ["deno.window", "deno.ns"]
+  },
+  "tasks": {
+    "dev": "deno run --watch --allow-env=FRED_API_KEY,PORT --allow-env --allow-net=api.stlouisfed.org --allow-read=./openapi.yaml main.ts",
+    "start": "deno run --allow-env=FRED_API_KEY,PORT --allow-net=api.stlouisfed.org --allow-read=./openapi.yaml main.ts",
+    "serve": "deno run --allow-env=FRED_API_KEY,PORT  --allow-net=api.stlouisfed.org --allow-read=./openapi.yaml main.ts"
+  },
+  "imports": {
+    "@std/assert": "jsr:@std/assert@1"
+  }
+}
